@@ -9,6 +9,7 @@ Vorlage unter `deploy/nginx`.
 
 - Die App läuft auch auf GitHub Pages unter https://muetzenfrosch.github.io/setsolver/ und wird bei jedem Push auf main aktualisiert.
 - Das Docker-Image wird auf Docker Hub veröffentlicht, für amd64, arm64 und arm/v7: bei jeder neuen Version und jeden Montag neu gebaut mit der neuesten stabilen Nginx-Version.
+- Blazor-Pakete auf 10.0.16 aktualisiert: Die bisherige Version 10.0.12 zieht `Microsoft.Extensions.Validation` mit einer bekannten Sicherheitslücke (GHSA-rqwp-67g9-2w53) nach, weshalb der Bau abbrach.
 
 ## 1.1 (15.10.2026)
 
