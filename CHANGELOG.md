@@ -5,7 +5,7 @@ Die fertige App jeder Version liegt als `set-finder-webserver-<Version>.zip` unt
 der Domain oder in einen Unterordner kopieren; für Apache liegt eine `.htaccess` bei, für Nginx steht eine
 Vorlage unter `deploy/nginx`.
 
-## 1.2 (noch nicht veröffentlicht)
+## 1.2 (14.12.2026)
 
 - Die App läuft auch auf GitHub Pages unter https://muetzenfrosch.github.io/setsolver/ und wird bei jedem Push auf main aktualisiert.
 - Das Docker-Image wird auf Docker Hub veröffentlicht, für amd64, arm64 und arm/v7: bei jeder neuen Version und jeden Montag neu gebaut mit der neuesten stabilen Nginx-Version.
